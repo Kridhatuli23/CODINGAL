@@ -3,7 +3,7 @@ class kridha:
     def __privmeth(self):
         print("I am Kridha and I am 14 years old.")
     def hello(self):
-        print("The private variable value is",kridha.__privatevar)
+        print("The private variable value is",kridha.__privmeth)
 foo=kridha()
 foo.hello()
 foo.__privmeth
